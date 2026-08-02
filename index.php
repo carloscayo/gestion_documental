@@ -81,7 +81,7 @@ try {
 
     <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4 pb-2">
         <div>
-            <h1 class="h3 mb-1 text-dark fw-bold" style="letter-spacing: -0.5px;">Mi Panel Personal</h1>
+            <h1 class="h3 mb-1 text-dark fw-bold" style="letter-spacing: -0.5px;">Mi Panel Personal 2026</h1>
             <p class="text-muted small mb-0"><i class="bi bi-person-workspace me-1"></i> Mostrando únicamente tus hojas de ruta registradas</p>
         </div>
         <?php if ($_SESSION['usuario_rol'] !== 'Consulta'): ?>
